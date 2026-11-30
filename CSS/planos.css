@@ -266,8 +266,13 @@ hr{
     display: flex;
     gap: 10px;
 }
-.logo-redes{
-    width: 50px;
-    background-color: white;
-    border-radius: 100%;
+.redes a{
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.redes a:hover{
+    color: #8953f5;
 }
