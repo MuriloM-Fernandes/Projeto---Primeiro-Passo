@@ -8,8 +8,10 @@
 }
 
 .logo img {
-    width: 200px;
-    height:auto
+    width: 300px;
+    height:auto;
+    background-color: white;
+    border-radius: 20px;
 }
 
 body {

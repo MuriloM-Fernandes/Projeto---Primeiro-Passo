@@ -13,8 +13,23 @@
     width: 40%;
     height: 100vh;
     background-color: #513690;
-    padding: 30px 100px;
-    align-content: center;
+    display: flex;
+    flex-direction: column; 
+}
+.logo{
+    margin: 50px;
+}
+.conteudo-le{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: white;
+    margin-top: 10%;
+    height: 100%;
+}
+.conteudo-le h1{
+    font-size: 100px;
 }
 .ld{
     width: 60%;
@@ -24,35 +39,16 @@
     flex-direction: column;
 }
 .logo{
-    width: 50%;
+    width: 40%;
     background-color: white;
     border-radius: 30px;
 }
 
-.conteudo-le{
-    display: flex;
-    flex-direction: column;
-    gap: 70px;
-}
-
-.le h1{
-    text-align: center;
-    color: white;
-    font-size: 80px;
-    font-family: 'Poppins';
-}
-.le p{
-    text-align: center;
-    color: white;
-    font-size: 20px;
-    font-family: 'Poppins';
-}
 .criar-conta{
     justify-content: right;
     display: flex;
-    margin-top: 2%;
-    margin-right: 10%;
     gap: 10px;
+    margin: 50px;
 }
 .criar-conta p{
     font-size: 32px;
