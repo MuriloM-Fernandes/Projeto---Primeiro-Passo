@@ -10,23 +10,40 @@
 .logo img {
     width: 300px;
     height:auto;
-    background-color: white;
+    background-color: transparent;
     border-radius: 20px;
 }
 
 body {
     font-family: "Poppins", sans-serif;
     min-height: 100vh;
-    background: linear-gradient(120deg, #0E1A3A, #513690, #8B5CF6);
-    color: #FFFFFF;
+    background: linear-gradient(180deg, #dcd6ee 0%, #e7e5f2 55%, #efeff4 100%);
 }
 
 header {
-    width: 90%;
-    margin: 30px auto;
+    padding-top: 20px;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
+    border-bottom: 1px solid #999;
+}
+header ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    font-size: 20px;
+}
+header ul a{
+    text-decoration: none;
+    color: white;
+    background-color: #813de0;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+header ul a:hover{
+    background-color: white;
+    color: #813de0;
+    border: 1px solid #999;
 }
 
 nav {
@@ -78,6 +95,7 @@ nav a {
     padding: 30px;
     border-radius: 30px;
     min-height: 380px;
+    color: white;
 
     display: flex;
     flex-direction: column;
