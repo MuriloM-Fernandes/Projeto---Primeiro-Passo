@@ -74,10 +74,34 @@ aside{
     display: flex;
     flex-direction: column;
     gap: 20px;
+    width: 50%;
+}
+.criar-conta1 span{
+    color: #0E1A3A;
+    font-weight: bold;
+    font-size: 19px;
+    padding-left: 10px;
+}
+.formulario-criar-conta h2{
+    color: #6439C8;
+    font-size: 50px;
+    font-weight: bold;
 }
 .data-cidade{
     display: flex;
-    gap: 20px;
+    justify-content: space-between;
+}
+.data-nascimento{
+    width: 40%;
+}
+.data-nascimento input{
+    padding: 10px;
+}
+.data-nascimento p{
+    min-width: 400px;
+}
+.cidade-estado{
+    width: 40%;
 }
 .btn-entrar a{
     background-color: #513690;
@@ -99,3 +123,241 @@ aside{
     transform: translateY(5px);
     box-shadow: 0 4px 0  #513690;
 }
+.criar-conta1 input{
+    background-color: white;
+    border-radius: 20px;
+    height: 60px;
+    border: none;
+    border: 2px solid #999;
+    width: 100%;
+    padding: 10px;
+
+}
+.criar-conta1 input::placeholder{
+    color: #4A5578;
+}
+.criar-conta1 input:focus{
+    outline: 2px solid #513690;
+    border: none;
+    padding-left: 10px;
+}
+
+.use-letras{
+    margin-left: 20px;
+    font-size: 12px;
+    color: #4A5578;
+}
+
+button{
+    background-color: #513690;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 16px;
+    padding: 10px 30px;
+    font-size: 25px;
+    transition: 0.3s ease;
+    box-shadow: 0 2px 0 black;
+}
+button:hover{
+    background-color: white;
+    color: #513690;
+    border: 1px solid #999;
+    transition: 0.3s ease;
+}
+button:active{
+    transform: translateY(5px);
+    box-shadow: 0 4px 0 #311C62;
+}
+.boneca{
+    position: absolute;
+    bottom: 0;
+    right: 15px;
+    width: 250px;
+    height: auto;
+}
+
+/*Responsividade/*
+
+
+
+/* TABLETS E NOTEBOOKS */
+@media (max-width: 1024px) {
+    article {
+        padding-left: 25px;
+        padding-right: 20px;
+    }
+
+    article h1 {
+        font-size: 38px;
+    }
+
+    .logo {
+        width: 230px;
+    }
+
+    .texto {
+        gap: 60px;
+    }
+
+    .criar-conta1 {
+        width: 70%;
+    }
+
+    .data-nascimento p {
+        min-width: auto;
+    }
+
+    .boneca {
+        width: 180px;
+    }
+}
+
+/* TABLETS E CELULARES */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+
+    article {
+        width: 100%;
+        min-height: auto;
+        padding: 30px;
+        gap: 40px;
+    }
+
+    .texto {
+        gap: 30px;
+    }
+
+    article h1 {
+        font-size: 35px;
+        max-width: 100%;
+    }
+
+    article ul {
+        gap: 15px;
+    }
+
+    aside {
+        width: 100%;
+        gap: 40px;
+        padding-bottom: 180px;
+    }
+
+    .btn-entrar {
+        padding: 25px 30px 0;
+    }
+
+    .formulario-criar-conta {
+        gap: 35px;
+        padding: 0 20px;
+    }
+
+    .formulario-criar-conta h2 {
+        font-size: 40px;
+    }
+
+    .criar-conta1 {
+        width: 85%;
+    }
+
+    .data-cidade {
+        gap: 15px;
+    }
+
+    .data-nascimento,
+    .cidade-estado {
+        width: 50%;
+    }
+
+    .data-nascimento input {
+        padding: 10px 5px;
+    }
+
+    .boneca {
+        width: 150px;
+        right: 10px;
+    }
+}
+
+/* CELULARES */
+@media (max-width: 480px) {
+    article {
+        padding: 25px 20px;
+    }
+
+    .logo {
+        width: 200px;
+    }
+
+    article h1 {
+        font-size: 30px;
+    }
+
+    article li {
+        font-size: 14px;
+    }
+
+    aside {
+        gap: 35px;
+        padding-bottom: 130px;
+    }
+
+    .btn-entrar {
+        padding: 20px 20px 0;
+        font-size: 13px;
+    }
+
+    .btn-entrar a {
+        font-size: 15px;
+        padding: 8px 16px;
+    }
+
+    .formulario-criar-conta {
+        gap: 25px;
+    }
+
+    .formulario-criar-conta h2 {
+        font-size: 35px;
+    }
+
+    .criar-conta1 {
+        width: 100%;
+        gap: 15px;
+    }
+
+    .criar-conta1 span {
+        font-size: 15px;
+    }
+
+    .criar-conta1 input {
+        height: 50px;
+        font-size: 13px;
+    }
+
+    .data-cidade {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .data-nascimento,
+    .cidade-estado {
+        width: 100%;
+    }
+
+    .use-letras {
+        font-size: 10px;
+    }
+
+    button {
+        font-size: 19px;
+        padding: 10px 25px;
+    }
+
+    .boneca {
+        width: 115px;
+        bottom: 10px;
+    }
+}
+
