@@ -27,9 +27,9 @@ nav a,
 }
 
 header{
-  background: white;
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  background: #efeff4;
+  display: flex;
+  justify-content: space-around;
   align-items: center;
   gap: 30px;
   padding: 15px 40px;
@@ -37,8 +37,7 @@ header{
 }
 
 .logo img{
-  height: 70px;
-  width: auto;
+  width: 300px;
   display: block;
 }
 
@@ -50,12 +49,22 @@ nav{
 }
 
 nav a{
-  background: #0f1c47;
+  background: #8B5CF6;
   color: white;
   font-size: 15px;
   font-weight: 500;
   padding: 12px 28px;
   border-radius: 999px;
+  transition: 0.3s ease;
+}
+nav a:hover{
+  color: #503493;
+  background-color: white;
+  border: 1px solid #999;
+}
+nav a:active{
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 white;
 }
 
 main{
@@ -330,4 +339,16 @@ footer{
   justify-content: space-between;
   font-size: 11px;
   color: #aab;
+}
+.filtros a:hover{
+  background-color: #0f1c47;
+  color: white;
+  transition: 0.3s ease;
+}
+.vaga a:hover{
+  background-color: #3b0f8c;
+  color: white;
+}
+.rodape-colunas a:hover{
+  color: #6d28d9;
 }

@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins%3Awght%40100%3B200%3B300%3B400%3B500%3B600&display=swap%27%29%3B');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.logo{
+    width: 300px;
+    background-color: white;
+    border-radius: 20px;
+}
+main{
+    display: flex;
+}
+article{
+    background: linear-gradient(135deg, #6439C8 38%, #311C62 88%);
+    width: 40%;
+    min-height: 100vh;
+    color: white;
+    text-align: justify;
+    padding-top: 40px;
+    padding-left: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 150px;
+}
+.texto{
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+article h1{
+    font-size: 50px;
+    max-width: 500px;
+}
+article ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 0;
+}
+article li::before {
+    content: "✓";
+    margin-right: 8px;
+    color: #6439C8;
+    background-color: white;
+    border-radius: 50%;
+    padding: 3px 7px;
+}
+aside{
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    gap: 50px;
+}
+.btn-entrar{
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 40px;
+    padding-top: 80px;
+    
+}
+.formulario-criar-conta{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+.criar-conta1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.data-cidade{
+    display: flex;
+    gap: 20px;
+}
+.btn-entrar a{
+    background-color: #513690;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    text-decoration: none;
+    border-radius: 30px;
+    padding: 10px 20px;
+    box-shadow: 2px 4px 2px black;
+}
+.btn-entrar a:hover{
+    background-color: white;
+    color: #513690;
+    font-weight: bold;
+    border: 1px solid #999;
+}
+.btn-entrar a:active{
+    transform: translateY(5px);
+    box-shadow: 0 4px 0  #513690;
+}
